@@ -1,0 +1,2 @@
+# newkosakatabab10
+LCN HSK2 KOSAKATA BAB10
